@@ -28,6 +28,7 @@ let obj = {
    title: 'Custom Function',
    message: 'Click close to trigger custom function',
    type: 'info',
+   colorBtn: '#00b35e',
    onClose: this.onClose
 }
 this.$refs.simplert.openSimplert(obj)
