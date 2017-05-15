@@ -18,5 +18,7 @@ https://mazipan.github.io/vue2-simplert/
 https://github.com/mazipan/vue2-simplert/wiki/Downloads
 
 ## Usage Guide
+https://github.com/mazipan/vue2-simplert/wiki/Usage-Guidance
 
 ## Methods And Props
+https://github.com/mazipan/vue2-simplert/wiki/Methods-And-Props
