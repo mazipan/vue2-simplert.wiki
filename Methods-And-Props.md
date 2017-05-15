@@ -3,8 +3,7 @@ You can add props in `simplert` component, example :
 ```html
 <simplert isUseRadius=true
           isUseIcon=true
-          ref="simplert"
-          :simplertData=simplertData>
+          ref="simplert">
 </simplert>
 ```
 
@@ -12,7 +11,6 @@ You can add props in `simplert` component, example :
 |---------------------------	|-----------------------|---------------------------------------------------	|
 | isUseRadius         	        | Boolean               | true : will use radius, false : not use radius     	|
 | isUseIcon         	        | Boolean               | true : will use icon, false : not use icon         	|
-| :simplertData         	| Object                | will set all data simplert needed                  	|
 | ref                           | String                | child reference [read here]                      	|
 
 ## Available Methods
