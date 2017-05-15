@@ -17,8 +17,7 @@ export default {
 ```html
 <simplert isUseRadius=true
           isUseIcon=true
-          ref="simplert"
-          :simplertData=simplertData>
+          ref="simplert">
 </simplert>
 ```
 
