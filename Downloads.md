@@ -1,0 +1,19 @@
+
+
+[![version](https://img.shields.io/npm/v/vue2-simplert.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert)
+[![downloads](https://img.shields.io/npm/dt/vue2-simplert.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert) 
+
+## Via npm
+[![npmjs](https://img.shields.io/badge/download-npmjs-red.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert) 
+```
+npm install vue2-simplert --save
+```
+
+## Via yarn
+[![yarnpkg](https://img.shields.io/badge/download-yarn-blue.svg?maxAge=3600)](https://yarnpkg.com/en/package/vue2-simplert)
+```
+yarn add vue2-simplert
+```
+
+## Download zip
+https://github.com/mazipan/vue2-simplert/releases
