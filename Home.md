@@ -10,3 +10,13 @@
 
 [![version](https://img.shields.io/npm/v/vue2-simplert.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert)
 [![downloads](https://img.shields.io/npm/dt/vue2-simplert.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert) 
+
+## Demo
+https://mazipan.github.io/vue2-simplert/
+
+## Download
+https://github.com/mazipan/vue2-simplert/wiki/Downloads
+
+## Usage Guide
+
+## Methods And Props
