@@ -22,7 +22,9 @@ var obj = {
   isShown: true,
   title: 'test',
   message: 'message',
-  type: 'success'
+  type: 'success',
+  colorBtn: '#00b35e',
+  onClose: this.onClose
 }
 this.$refs.simplert.openSimplert(obj)
 ```
@@ -33,13 +35,14 @@ this.$refs.simplert.openSimplert(obj)
 | closeSimplert                 | -                     | close simplert popup                                  |
 | openSimplert         	        | Object                | open simplert popup with predifined object passed     |
 
-## Object Simplert
+## Object Parameter Simplert
 ```javascript
 {
   title: 'test', //string
   message: 'message', //string
   type: 'success', //string type : info (default), success, warning, error
-  colorBtn: '#eee' //hex color code
+  colorBtn: '#00b35e', //hex color code
+  onClose: this.onClose //function when close triggered
 }
 ```
 
