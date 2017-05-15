@@ -13,7 +13,7 @@ You can add props in `simplert` component, example :
 | isUseRadius         	        | Boolean               | true : will use radius, false : not use radius     	|
 | isUseIcon         	        | Boolean               | true : will use icon, false : not use icon         	|
 | :simplertData         	| Object                | will set all data simplert needed                  	|
-| ref                           | String                | child reference [read here] [1]                  	|
+| ref                           | String                | child reference [read here]                      	|
 
 ## Available Methods
 You can call available methods in `simplert` with `$ref`, example : 
@@ -43,4 +43,4 @@ this.$refs.simplert.openSimplert(obj)
 }
 ```
 
-[1]: https://vuejs.org/v2/guide/components.html#Child-Component-Refs
+[read here]: https://vuejs.org/v2/guide/components.html#Child-Component-Refs
