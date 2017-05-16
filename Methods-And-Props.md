@@ -36,11 +36,15 @@ this.$refs.simplert.openSimplert(obj)
 ## Object Parameter Simplert
 ```javascript
 {
-  title: 'test', //string
-  message: 'message', //string
-  type: 'success', //string type : info (default), success, warning, error
-  colorBtn: '#00b35e', //hex color code (default: #068AC9)
-  onClose: this.onClose //function when close triggered
+  title: 'test', //string -- title alert
+  message: 'message', //string -- message alert
+  type: 'success', //string -- type : info (default), success, warning, error
+  colorBtn: '#00b35e', //string -- hex color code (default: #068AC9)
+  onClose: this.onClose //function -- when close triggered
+  customCloseBtnText: '', //string -- close button text
+  customCloseBtnClass: '', //string -- custom class fro button close
+  customClass: '', //string -- custom class in simplert div
+  customIconUrl: '' //string -- custom url custom image icon
 }
 ```
 
