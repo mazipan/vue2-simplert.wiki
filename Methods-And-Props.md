@@ -7,14 +7,14 @@ You can add props in `simplert` component, example :
 </simplert>
 ```
 
-| Attribute         	        | Parameter             | Description                                        	|
-|---------------------------	|-----------------------|---------------------------------------------------	|
-| isUseRadius         	        | Boolean               | true : will use radius, false : not use radius     	|
-| isUseIcon         	        | Boolean               | true : will use icon, false : not use icon         	|
-| ref                           | String                | child reference [read here]                      	|
+| Attribute         	        | Value Type            |Default Value| Description                          	|
+|---------------------------	|-----------------------|-------------|--------------------------------------	|
+| isUseRadius         	        | Boolean               | false       | true : will use radius, false : not use radius     	|
+| isUseIcon         	        | Boolean               | false       | true : will use icon, false : not use icon         	|
+| ref                           | String                | -           | child reference, [read here]                      	|
 
 ## Available Methods
-You can call available methods in `simplert` with `$ref`, example : 
+You can call available methods in `simplert` with `this.$refs.simplert.someMethod()`, example : 
 ```javascript
 var obj = {
   isShown: true,
@@ -39,7 +39,7 @@ this.$refs.simplert.openSimplert(obj)
   title: 'test', //string
   message: 'message', //string
   type: 'success', //string type : info (default), success, warning, error
-  colorBtn: '#00b35e', //hex color code
+  colorBtn: '#00b35e', //hex color code (default: #068AC9)
   onClose: this.onClose //function when close triggered
 }
 ```
