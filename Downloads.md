@@ -5,13 +5,13 @@
 
 ## Via npm
 [![npmjs](https://img.shields.io/badge/download-npmjs-red.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert) 
-```
+```bash
 npm install vue2-simplert --save
 ```
 
 ## Via yarn
 [![yarnpkg](https://img.shields.io/badge/download-yarn-blue.svg?maxAge=3600)](https://yarnpkg.com/en/package/vue2-simplert)
-```
+```bash
 yarn add vue2-simplert
 ```
 
