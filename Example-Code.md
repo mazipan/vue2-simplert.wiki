@@ -25,34 +25,171 @@ All code example using same HTML template :
 14. [Alert With Confirm Button Function](#alert-with-confirm-button-function)
 
 ## Information Alert
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Success Alert
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'success'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Error Alert
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'error'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Warning Alert
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'warning'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert Without Title
+```javascript
+let obj = {
+    message: 'Alert Message',
+    type: 'info'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With HTML Content
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: '<span style="color:red;">I am HTML</span>',
+    type: 'info'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Custom Close Text
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    customCloseBtnText: 'I am Close Button'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Custom Close Class
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    customCloseBtnClass: 'btn-warning'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Custom Close Function
+```javascript
+let closeFn = function() {
+    alert("I am Closed")
+}
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    onClose: closeFn
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Custom Class
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    customClass: 'popup-custom-class'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Custom Icon
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    customIconUrl: 'https://cdn2.iconfinder.com/data/icons/social-productivity-line-art-1/128/face-sad-512.png'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Confirm Button
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    useConfirmBtn: true
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Confirm Button Custom Text
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    useConfirmBtn: true,
+    customConfirmBtnText: 'OK'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Confirm Button Custom Class
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    useConfirmBtn: true,
+    customConfirmBtnClass: 'btn-warning'
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 ## Alert With Confirm Button Function
+```javascript
+let confirmFn = function() {
+    alert("I am Confirmed")
+}
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    useConfirmBtn: true,
+    onConfirm: confirmFn
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
 
 
