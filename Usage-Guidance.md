@@ -14,9 +14,17 @@ export default {
 ```
 
 ## Template
+for below version v0.1.0, use : 
 ```html
 <simplert isUseRadius=true
           isUseIcon=true
+          ref="simplert">
+</simplert>
+```
+from v0.1.0 we change `isUseRadius` to `useRadius` and `isUseIcon` to `useIcon` and change default to TRUE.
+```html
+<simplert useRadius=true
+          useIcon=true
           ref="simplert">
 </simplert>
 ```
@@ -27,7 +35,6 @@ let obj = {
    title: 'Custom Function',
    message: 'Click close to trigger custom function',
    type: 'info',
-   colorBtn: '#00b35e',
    onClose: this.onClose
 }
 this.$refs.simplert.openSimplert(obj)
