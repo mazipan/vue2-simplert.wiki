@@ -25,3 +25,6 @@ https://github.com/mazipan/vue2-simplert/wiki/Methods-And-Props
 
 ## Example Code
 https://github.com/mazipan/vue2-simplert/wiki/Example-Code
+
+## Stories
+https://github.com/mazipan/vue2-simplert/wiki/Stories
