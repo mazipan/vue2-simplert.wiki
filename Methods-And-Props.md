@@ -51,12 +51,12 @@ this.$refs.simplert.openSimplert(obj)
   customClass: '', //string -- custom class in simplert div
   customIconUrl: '', //string -- custom url custom image icon
   customCloseBtnText: '', //string -- close button text
-  customCloseBtnClass: '', //string -- custom class fro button close
+  customCloseBtnClass: '', //string -- custom class for close button
   onClose: this.onClose, //function -- when close triggered
-  useConfirmBtn: false, //
-  customConfirmBtnText: '', //
-  customConfirmBtnClass: '', //
-  onConfirm: this.onConfirm //
+  useConfirmBtn: false, //boolean -- using confirm button
+  customConfirmBtnText: '', //string -- confirm button text
+  customConfirmBtnClass: '', //string -- custom class for confirm button
+  onConfirm: this.onConfirm //function -- when confirm button triggered
 }
 ```
 
