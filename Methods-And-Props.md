@@ -1,16 +1,26 @@
 ## Available Props
 You can add props in `simplert` component, example : 
+for below version v0.1.0, use : 
 ```html
 <simplert isUseRadius=true
           isUseIcon=true
           ref="simplert">
 </simplert>
 ```
+from v0.1.0 we change `isUseRadius` to `useRadius` and `isUseIcon` to `useIcon` and change default to TRUE.
+```html
+<simplert useRadius=true
+          useIcon=true
+          ref="simplert">
+</simplert>
+```
 
 | Attribute         	        | Value Type            |Default Value| Description                          	|
 |---------------------------	|-----------------------|-------------|--------------------------------------	|
-| isUseRadius         	        | Boolean               | false       | true : will use radius, false : not use radius     	|
-| isUseIcon         	        | Boolean               | false       | true : will use icon, false : not use icon         	|
+| isUseRadius (**REMOVED in v0.1.0**) | Boolean            | false | true : will use radius, false : not use radius     	|
+| isUseIcon (**REMOVED in v0.1.0**) | Boolean              | false | true : will use icon, false : not use icon         	|
+| useRadius         	        | Boolean               | true | true : will use radius, false : not use radius     	|
+| useIcon         	        | Boolean               | true | true : will use icon, false : not use icon         	|
 | ref                           | String                | -           | child reference, [read here]                      	|
 
 ## Available Methods
@@ -21,7 +31,6 @@ var obj = {
   title: 'test',
   message: 'message',
   type: 'success',
-  colorBtn: '#00b35e',
   onClose: this.onClose
 }
 this.$refs.simplert.openSimplert(obj)
@@ -39,12 +48,15 @@ this.$refs.simplert.openSimplert(obj)
   title: 'test', //string -- title alert
   message: 'message', //string -- message alert
   type: 'success', //string -- type : info (default), success, warning, error
-  colorBtn: '#00b35e', //string -- hex color code (default: #068AC9)
-  onClose: this.onClose //function -- when close triggered
+  customClass: '', //string -- custom class in simplert div
+  customIconUrl: '', //string -- custom url custom image icon
   customCloseBtnText: '', //string -- close button text
   customCloseBtnClass: '', //string -- custom class fro button close
-  customClass: '', //string -- custom class in simplert div
-  customIconUrl: '' //string -- custom url custom image icon
+  onClose: this.onClose, //function -- when close triggered
+  useConfirmBtn: false, //
+  customConfirmBtnText: '', //
+  customConfirmBtnClass: '', //
+  onConfirm: this.onConfirm //
 }
 ```
 
