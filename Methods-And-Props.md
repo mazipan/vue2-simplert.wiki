@@ -56,7 +56,8 @@ this.$refs.simplert.openSimplert(obj)
   useConfirmBtn: false, //boolean -- using confirm button
   customConfirmBtnText: '', //string -- confirm button text
   customConfirmBtnClass: '', //string -- custom class for confirm button
-  onConfirm: this.onConfirm //function -- when confirm button triggered
+  onConfirm: this.onConfirm, //function -- when confirm button triggered
+  disableOverlayClick: false //boolean -- set to true if you want disable overlay click function
 }
 ```
 
