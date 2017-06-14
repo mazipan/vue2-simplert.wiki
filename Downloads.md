@@ -6,7 +6,7 @@
 ## Via npm
 [![npmjs](https://img.shields.io/badge/download-npmjs-red.svg?maxAge=3600)](https://www.npmjs.com/package/vue2-simplert) 
 ```bash
-npm install vue2-simplert --save
+npm install vue2-simplert@latest --save
 ```
 
 ## Via yarn
