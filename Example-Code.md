@@ -24,6 +24,8 @@ All code example using same HTML template :
 14. [Alert With Confirm Button Custom Class](#alert-with-confirm-button-custom-class)
 15. [Alert With Confirm Button Function](#alert-with-confirm-button-function)
 16. [Alert With Disable Overlay Click](#alert-with-disable-overlay-click)
+17. [Alert With No Button Show](#alert-with-no-button-show)
+
 
 ## Information Alert
 ```javascript
@@ -203,4 +205,14 @@ let obj = {
 this.$refs.simplert.openSimplert(obj)
 ```
 
+## Alert With No Button Show
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    hideAllButton: true
+}
+this.$refs.simplert.openSimplert(obj)
+```
 
