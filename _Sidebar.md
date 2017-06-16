@@ -1,0 +1,6 @@
+- [Home](https://github.com/mazipan/vue2-simplert/wiki)
+  + [How to Download](https://github.com/mazipan/vue2-simplert/wiki/Downloads)
+  + [Usage Guide](https://github.com/mazipan/vue2-simplert/wiki/Usage-Guidance)
+  + [Methods And Props](https://github.com/mazipan/vue2-simplert/wiki/Methods-And-Props)
+  + [Example Code](https://github.com/mazipan/vue2-simplert/wiki/Example-Code)
+  + [Stories](https://github.com/mazipan/vue2-simplert/wiki/Stories)
