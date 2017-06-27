@@ -1,13 +1,5 @@
 ## Available Props
 You can add props in `simplert` component, example : 
-for below version v0.1.0, use : 
-```html
-<simplert isUseRadius=true
-          isUseIcon=true
-          ref="simplert">
-</simplert>
-```
-from v0.1.0 we change `isUseRadius` to `useRadius` and `isUseIcon` to `useIcon` and change default to TRUE.
 ```html
 <simplert useRadius=true
           useIcon=true
@@ -17,10 +9,8 @@ from v0.1.0 we change `isUseRadius` to `useRadius` and `isUseIcon` to `useIcon` 
 
 | Attribute         	        | Value Type            |Default Value| Description                          	|
 |---------------------------	|-----------------------|-------------|--------------------------------------	|
-| isUseRadius (**REMOVED in v0.1.0**) | Boolean            | false | true : will use radius, false : not use radius     	|
-| isUseIcon (**REMOVED in v0.1.0**) | Boolean              | false | true : will use icon, false : not use icon         	|
-| useRadius         	        | Boolean               | true | true : will use radius, false : not use radius     	|
-| useIcon         	        | Boolean               | true | true : will use icon, false : not use icon         	|
+| useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's massage box and buttons have rounded corners    	|
+| useIcon         	        | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
 | ref                           | String                | -           | child reference, [read here]                      	|
 
 ## Available Methods
