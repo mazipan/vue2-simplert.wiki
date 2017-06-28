@@ -9,7 +9,7 @@ You can add props in `simplert` component, example :
 
 | Attribute         	        | Value Type            |Default Value| Description                          	|
 |---------------------------	|-----------------------|-------------|--------------------------------------	|
-| useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's massage box and buttons have rounded corners    	|
+| useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's message box and buttons have rounded corners    	|
 | useIcon         	        | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
 | ref                           | String                | -           | child reference, [read here]                      	|
 
