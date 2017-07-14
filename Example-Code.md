@@ -1,7 +1,7 @@
 All code example using same HTML template : 
 ```html
-<simplert useRadius=true
-          useIcon=true
+<simplert :useRadius="true"
+          :useIcon="true"
           ref="simplert">
 </simplert>
 ```
