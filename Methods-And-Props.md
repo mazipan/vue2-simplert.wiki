@@ -1,16 +1,16 @@
 ## Available Props
 You can add props in `simplert` component, example : 
 ```html
-<simplert useRadius=true
-          useIcon=true
+<simplert :useRadius="true"
+          :useIcon="true"
           ref="simplert">
 </simplert>
 ```
 
 | Attribute         	        | Value Type            |Default Value| Description                          	|
 |---------------------------	|-----------------------|-------------|--------------------------------------	|
-| useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's message box and buttons have rounded corners    	|
-| useIcon         	        | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
+| :useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's message box and buttons have rounded corners    	|
+| :useIcon         	        | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
 | ref                           | String                | -           | child reference, [read here]                      	|
 
 ## Available Methods
