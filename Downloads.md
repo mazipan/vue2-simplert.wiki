@@ -15,5 +15,12 @@ npm install vue2-simplert@latest --save-dev
 yarn add vue2-simplert@latest
 ```
 
+## Via CDN
+![cdn](https://img.shields.io/badge/download-cdn-green.svg?maxAge=3600)
+```bash
+https://unpkg.com/vue2-simplert@{version}/dist/simplert.bundle.js
+```
+Example : https://unpkg.com/vue2-simplert@0.5.1/dist/simplert.bundle.js
+
 ## Download zip
 https://github.com/mazipan/vue2-simplert/releases
