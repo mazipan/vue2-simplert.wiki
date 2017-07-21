@@ -1,3 +1,9 @@
+## Add Simplert from CDN
+Just add this script link, replace `latest` with spesific version you want, ex : 0.5.1
+```html
+<script src="https://unpkg.com/vue2-simplert@latest/dist/simplert.bundle.js"></script>
+```
+
 ## Import Simplert from node_modules
 You need run `npm install vue2-simplert --save` first, then import `simplert` to your component like
 ```javascript
