@@ -28,7 +28,9 @@ this.$refs.simplert.openSimplert(obj)
 
 | Method Name                   | Parameter             | Description                                        	|
 |---------------------------	|-----------------------|---------------------------------------------------	|
-| closeOverlay                  | -                     |                                                	|
+| closeOverlay                  | -                     | close overlay and simplert (internal method : do not call) |
+| justCloseSimplert             | -                     | close simplert without fired `onClose` method        	|
+| whenConfirm                   | -                     | fired `onConfirm` and close simplert popup            |
 | closeSimplert                 | -                     | close simplert popup                                  |
 | openSimplert         	        | Object                | open simplert popup with predifined object passed     |
 
@@ -48,7 +50,8 @@ this.$refs.simplert.openSimplert(obj)
   customConfirmBtnClass: '', //string -- custom class for confirm button
   onConfirm: this.onConfirm, //function -- when confirm button triggered
   disableOverlayClick: false, //boolean -- set to true if you want disable overlay click function
-  hideAllButton: false //boolean -- set to true if you want hide all button
+  hideAllButton: false, //boolean -- set to true if you want hide all button
+  onOpen: null //function -- when simplert open will fire this method if available
 }
 ```
 
