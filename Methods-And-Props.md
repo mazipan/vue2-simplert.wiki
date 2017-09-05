@@ -36,7 +36,7 @@ this.$refs.simplert.openSimplert(obj)
 
 ## Object Parameter Simplert
 
-| Property                   | Type - Default Value | Description                                        	|
+| Property                   | Type - Default       | Description                                        	|
 |--------------------------- |----------------------|---------------------------------------------------	|
 | title                      | string - empty       | Title of alert                                      |
 | message                    | string - empty       | Message of alert                                    |
