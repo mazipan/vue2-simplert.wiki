@@ -10,8 +10,8 @@ You can add props in `simplert` component, example :
 | Attribute         	        | Value Type            |Default Value| Description                          	|
 |---------------------------	|-----------------------|-------------|--------------------------------------	|
 | :useRadius         	        | Boolean               | true | Setting useRadius to true will make Simplert's message box and buttons have rounded corners    	|
-| :useIcon         	        | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
-| ref                           | String                | -           | child reference, [read here]                      	|
+| :useIcon         	          | Boolean               | true | true : will use SweatAlert icon based on `type`, false : not use icon         	|
+| ref                         | String                | -           | child reference, [read here]         	|
 
 ## Available Methods
 You can call available methods in `simplert` with `this.$refs.simplert.someMethod()`, example : 
@@ -27,7 +27,7 @@ this.$refs.simplert.openSimplert(obj)
 ```
 
 | Method Name                   | Parameter             | Description                                        	|
-|---------------------------	|-----------------------|---------------------------------------------------	|
+|-----------------------------	|-----------------------|---------------------------------------------------	|
 | closeOverlay                  | -                     | close overlay and simplert (internal method : do not call) |
 | justCloseSimplert             | -                     | close simplert without fired `onClose` method        	|
 | whenConfirm                   | -                     | fired `onConfirm` and close simplert popup            |
@@ -35,6 +35,26 @@ this.$refs.simplert.openSimplert(obj)
 | openSimplert         	        | Object                | open simplert popup with predifined object passed     |
 
 ## Object Parameter Simplert
+
+| Property                   | Type - Default Value | Description                                        	|
+|--------------------------- |----------------------|---------------------------------------------------	|
+| title                      | string - empty       | Title of alert                                      |
+| message                    | string - empty       | Message of alert                                    |
+| type                       | string - 'info'      | Type of icon will used                              |
+| customClass                | string - empty       | Adding extra class in parent simplert               |
+| customIconUrl              | string - empty       | Using custom icon instead of default                |
+| customCloseBtnText         | string - empty       | Using custom text in button close                   |
+| customCloseBtnClass        | string - empty       | Change default class in button close                |
+| onClose                    | function - undefined | Function will fired when close button clicked       |
+| useConfirmBtn              | boolean - false      | Using two button with close and confirm             |
+| customConfirmBtnText       | string - empty       | Using custom text in button confirm                 |
+| customConfirmBtnClass      | string - empty       | Change default class in button confirm              |
+| onConfirm                  | function - undefined | Function will fired when confirm button clicked     |
+| disableOverlayClick        | string - empty       | Prevent click overlay will close alert              |
+| hideAllButton              | boolean - false      | Hide both button close and confirm                  |
+| onOpen                     | function - undefined | Function will fired when open alert                 |
+| showXclose                 | boolean - false      | Show X close button in right corner of alert        |
+
 ```javascript
 {
   title: 'test', //string -- title alert
@@ -51,7 +71,8 @@ this.$refs.simplert.openSimplert(obj)
   onConfirm: this.onConfirm, //function -- when confirm button triggered
   disableOverlayClick: false, //boolean -- set to true if you want disable overlay click function
   hideAllButton: false, //boolean -- set to true if you want hide all button
-  onOpen: null //function -- when simplert open will fire this method if available
+  onOpen: null, //function -- when simplert open will fire this method if available
+  showXclose: true //boolean -- show x close button
 }
 ```
 
