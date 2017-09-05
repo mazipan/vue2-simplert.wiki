@@ -45,14 +45,14 @@ this.$refs.simplert.openSimplert(obj)
 | customIconUrl              | string - empty       | Using custom icon instead of default                |
 | customCloseBtnText         | string - empty       | Using custom text in button close                   |
 | customCloseBtnClass        | string - empty       | Change default class in button close                |
-| onClose                    | function - undefined | Function will fired when close button clicked       |
+| onClose                    | func - undefined     | Function will fired when close button clicked       |
 | useConfirmBtn              | boolean - false      | Using two button with close and confirm             |
 | customConfirmBtnText       | string - empty       | Using custom text in button confirm                 |
 | customConfirmBtnClass      | string - empty       | Change default class in button confirm              |
-| onConfirm                  | function - undefined | Function will fired when confirm button clicked     |
+| onConfirm                  | func - undefined     | Function will fired when confirm button clicked     |
 | disableOverlayClick        | string - empty       | Prevent click overlay will close alert              |
 | hideAllButton              | boolean - false      | Hide both button close and confirm                  |
-| onOpen                     | function - undefined | Function will fired when open alert                 |
+| onOpen                     | func - undefined     | Function will fired when open alert                 |
 | showXclose                 | boolean - false      | Show X close button in right corner of alert        |
 
 ```javascript
