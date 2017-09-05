@@ -25,6 +25,8 @@ All code example using same HTML template :
 15. [Alert With Confirm Button Function](#alert-with-confirm-button-function)
 16. [Alert With Disable Overlay Click](#alert-with-disable-overlay-click)
 17. [Alert With No Button Show](#alert-with-no-button-show)
+18. [Alert With onOpen Function](#alert-with-onopen-function)
+19. [Alert With close X](#alert-with-close-x)
 
 
 ## Information Alert
@@ -216,3 +218,27 @@ let obj = {
 this.$refs.simplert.openSimplert(obj)
 ```
 
+## Alert With onOpen Function
+```javascript
+let openFn = function() {
+    alert("I am Confirmed")
+}
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    onOpen: openFn
+}
+this.$refs.simplert.openSimplert(obj)
+```
+
+## Alert With Close X
+```javascript
+let obj = {
+    title: 'Alert Title',
+    message: 'Alert Message',
+    type: 'info',
+    showXclose: true
+}
+this.$refs.simplert.openSimplert(obj)
+```
